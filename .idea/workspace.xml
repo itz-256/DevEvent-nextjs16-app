@@ -31,7 +31,7 @@
     &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
     &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
     &quot;js.debugger.nextJs.config.created.client&quot;: &quot;true&quot;,
     &quot;js.debugger.nextJs.config.created.server&quot;: &quot;true&quot;,
     &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
@@ -84,7 +84,7 @@
       <workItem from="1764327532224" duration="3900000" />
       <workItem from="1764409150300" duration="5229000" />
       <workItem from="1764414434824" duration="337000" />
-      <workItem from="1764414788706" duration="2647000" />
+      <workItem from="1764414788706" duration="2896000" />
     </task>
     <servers />
   </component>
